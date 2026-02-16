@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://uteq.com/servicios/impuesto"
+           xmlns="http://uteq.com/servicios/impuesto"
+           elementFormDefault="qualified">
+
+    <xs:element name="CalcularImpuestoRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="monto" type="xs:double"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="CalcularImpuestoResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="totalConImpuesto" type="xs:double"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
